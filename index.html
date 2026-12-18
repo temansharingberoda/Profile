@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teman Sharing Beroda — Komunitas Inline Skating Jakarta</title>
+<meta name="description" content="Teman Sharing Beroda: komunitas inline skating inklusif di Jakarta. Gratis, ramah pemula, belajar bareng, berbagi, dan berdampak. #TemanBermainTemanBeroda">
+<meta name="theme-color" content="#0b0b45">
+<meta property="og:title" content="Teman Sharing Beroda — Roll with Purpose">
+<meta property="og:description" content="OneDerful Journey: Growing with purpose, rolling with impact. Komunitas inline skating gratis & ramah pemula di Jakarta.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/hero.jpg">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<noscript><style>.preloader{display:none!important}</style></noscript>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="pre-inner">
+    <img class="pre-logo" src="assets/img/logo-white.png" alt="">
+    <div class="pre-count"><span id="preNum">0</span><i>%</i></div>
+    <div class="pre-bar"><span id="preBar"></span></div>
+    <svg class="pre-wheel" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="8"/><circle cx="50" cy="50" r="12" fill="currentColor"/><g stroke="currentColor" stroke-width="5"><path d="M50 6v22M50 72v22M6 50h22M72 50h22"/></g></svg>
+  </div>
+</div>
+
+<div class="cursor" id="cursor"><span id="cursorLabel"></span></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="progress" id="progress"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#hero" class="nav-logo" aria-label="Teman Sharing Beroda">
+    <img src="assets/img/logo-white.png" alt="Teman Sharing Beroda">
+  </a>
+  <nav class="nav-links" aria-label="Menu utama">
+    <a href="#tentang">Tentang</a>
+    <a href="#nilai">Nilai</a>
+    <a href="#aktivitas">Aktivitas</a>
+    <a href="#perjalanan">Perjalanan</a>
+    <a href="#event">Event</a>
+    <a href="#lokasi">Lokasi</a>
+    <a href="#partner">Partner</a>
+  </nav>
+  <a href="#gabung" class="btn btn-orange nav-cta magnetic"><span>Gabung</span></a>
+  <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<div class="menu" id="menu">
+  <div class="menu-links">
+    <a href="#tentang"><span>01</span>Tentang</a>
+    <a href="#nilai"><span>02</span>Nilai</a>
+    <a href="#aktivitas"><span>03</span>Aktivitas</a>
+    <a href="#perjalanan"><span>04</span>Perjalanan</a>
+    <a href="#event"><span>05</span>Event</a>
+    <a href="#lokasi"><span>06</span>Lokasi</a>
+    <a href="#partner"><span>07</span>Partner</a>
+    <a href="#gabung"><span>08</span>Gabung</a>
+  </div>
+  <p class="menu-foot">#TemanBermainTemanBeroda</p>
+</div>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg"><img src="assets/img/hero.jpg" alt="Para Temans Teman Sharing Beroda berkumpul di taman" fetchpriority="high"></div>
+  <div class="hero-shade"></div>
+  <div class="speed-lines" aria-hidden="true">
+    <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+  </div>
+  <div class="hero-slash" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <p class="eyebrow hero-eyebrow"><span class="dot"></span> Inclusive Inline Skating Community &middot; Jakarta</p>
+    <h1 class="hero-title" aria-label="Roll with purpose">
+      <span class="hl"><span class="hl-in" data-split>ROLL WITH</span></span>
+      <span class="hl"><span class="hl-in outline" data-split>PURPOSE.</span></span>
+    </h1>
+    <div class="hero-row">
+      <p class="hero-sub">Komunitas inline skating <b>gratis &amp; ramah pemula</b>. Belajar dari nol, berbagi ilmu, dan bergerak bareng untuk dampak yang lebih besar.</p>
+      <div class="hero-cta">
+        <a href="#gabung" class="btn btn-orange magnetic" data-cursor="link"><span>Gabung Komunitas</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#aktivitas" class="btn btn-ghost magnetic" data-cursor="link"><span>Jadwal Latihan</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-badge" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+      <text><textPath href="#circ" textLength="484" lengthAdjust="spacing">FREE &bull; BEGINNER FRIENDLY &bull; INCLUSIVE &bull; KEEP ROLLING &bull;</textPath></text>
+    </svg>
+    <img src="assets/img/icon.png" alt="">
+  </div>
+
+  <div class="hero-foot">
+    <p class="hero-tag">OneDerful Journey &mdash; <em>Growing with purpose, rolling with impact</em></p>
+    <div class="scroll-cue"><span>Scroll</span><i></i></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<section class="marquee" aria-hidden="true">
+  <div class="marquee-skew">
+    <div class="m-track" data-speed="1">
+      <div class="m-set"><span>LEARN</span><b>&#9679;</b><span class="o">SHARE</span><b>&#9679;</b><span>IMPACT</span><b>&#9679;</b><span class="o">KEEP ROLLING</span><b>&#9679;</b></div>
+      <div class="m-set"><span>LEARN</span><b>&#9679;</b><span class="o">SHARE</span><b>&#9679;</b><span>IMPACT</span><b>&#9679;</b><span class="o">KEEP ROLLING</span><b>&#9679;</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- TENTANG -->
+<section class="about" id="tentang">
+  <div class="wrap">
+    <p class="eyebrow dark"><span class="dot"></span> Tentang Kami</p>
+    <h2 class="mega dark">
+      <span class="hl"><span class="hl-in">Setiap perjalanan</span></span>
+      <span class="hl"><span class="hl-in">punya cerita.</span></span>
+    </h2>
+
+    <p class="scrub" id="scrub">Bagi kami, bergerak bukan sekadar berpindah dari satu tempat ke tempat lain. Ini tentang kebebasan untuk menjelajah, keberanian mencoba hal baru, dan koneksi yang kita bangun di sepanjang jalan.</p>
+
+    <div class="about-grid">
+      <div class="about-media">
+        <div class="reveal-img big"><img src="assets/img/about.jpg" alt="Temans berfoto bersama di bawah jalur monorel" loading="lazy" data-speed="0.12"></div>
+        <div class="reveal-img small s1"><img src="assets/img/learn.jpg" alt="Wajah ceria para member" loading="lazy" data-speed="0.25"></div>
+        <div class="reveal-img small s2"><img src="assets/img/feet.jpg" alt="Tiga skater berjalan dengan kaos TSB" loading="lazy" data-speed="0.18"></div>
+        <div class="sticker" aria-hidden="true">Since<br><b>2025</b></div>
+      </div>
+      <div class="about-text">
+        <p>Berawal dari kecintaan sederhana pada inline skating, Teman Sharing Beroda tumbuh menjadi komunitas inklusif tempat orang dari beragam latar belakang datang untuk <b>belajar, bergerak, dan bertumbuh</b>.</p>
+        <p>Dari skater pemula yang baru menemukan keseimbangan, hingga skater berpengalaman yang berbagi ilmu, setiap putaran roda adalah kesempatan menemukan sesuatu yang baru.</p>
+        <blockquote>Yang paling berharga bukan tujuannya. Tapi orang-orang yang kita temui, pengalaman yang kita bagi, dan kenangan yang kita ciptakan di sepanjang jalan.</blockquote>
+        <p class="founder">Diinisiasi oleh <b>Aziz Saepul Mubarok</b> &amp; Temans</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ANGKA -->
+<section class="stats" id="angka">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot"></span> Dalam angka</p>
+    <div class="stat-grid">
+      <div class="stat"><div class="num"><span data-count="380" data-suffix="+">0</span></div><p>Member diterima<br>di 4 batch</p></div>
+      <div class="stat"><div class="num"><span data-count="602" data-suffix="+">0</span></div><p>Pendaftar<br>Batch 2&ndash;4</p></div>
+      <div class="stat"><div class="num"><span data-count="26">0</span></div><p>Event &amp;<br>kolaborasi</p></div>
+      <div class="stat"><div class="num"><span data-count="250">0</span></div><p>Pohon mangrove<br>ditanam</p></div>
+      <div class="stat"><div class="num"><span data-count="11.8" data-decimals="1" data-suffix="K">0</span></div><p>Followers<br>Instagram</p></div>
+      <div class="stat"><div class="num"><span data-count="13.5" data-decimals="1" data-suffix="M">0</span></div><p>Tayangan Instagram<br>30 hari terakhir</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- NILAI (horizontal) -->
+<section class="values" id="nilai">
+  <div class="h-wrap" id="hWrap">
+    <div class="h-head">
+      <p class="eyebrow"><span class="dot"></span> Core Value</p>
+      <h2 class="mega">
+        <span class="hl"><span class="hl-in">Empat nilai,</span></span>
+        <span class="hl"><span class="hl-in o">satu semangat.</span></span>
+      </h2>
+      <div class="h-progress"><span id="hBar"></span></div>
+      <p class="h-hint">Scroll <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+    </div>
+    <div class="h-track" id="hTrack">
+      <article class="v-card">
+        <img src="assets/img/learn.jpg" alt="" loading="lazy">
+        <div class="v-shade"></div>
+        <span class="v-num">01</span>
+        <div class="v-body">
+          <h3>LEARN</h3>
+          <p>Semua orang mulai dari suatu tempat. TSB adalah ruang untuk belajar dari nol, bukan hanya soal skating, tapi juga disiplin, kesabaran, dan pertumbuhan. Setiap jatuh, setiap coba lagi, setiap kemajuan kecil adalah pelajaran yang membentuk siapa kita.</p>
+        </div>
+      </article>
+      <article class="v-card">
+        <img src="assets/img/nutri.jpg" alt="" loading="lazy">
+        <div class="v-shade"></div>
+        <span class="v-num">02</span>
+        <div class="v-body">
+          <h3>SHARE</h3>
+          <p>Ilmu tumbuh saat dibagikan. Di komunitas ini kita belajar satu sama lain, membantu sesama Teman meningkatkan kepercayaan diri di atas roda dan dalam hidup. Karena berbagi berarti melaju bersama, bukan sendirian.</p>
+        </div>
+      </article>
+      <article class="v-card">
+        <img src="assets/img/mangrove.jpg" alt="" loading="lazy">
+        <div class="v-shade"></div>
+        <span class="v-num">03</span>
+        <div class="v-body">
+          <h3>IMPACT</h3>
+          <p>Kami melaju dengan tujuan. Lewat kegiatan dan aksi, kami ingin menghadirkan dampak positif: menginspirasi, mendukung inklusivitas, dan menyebarkan kebaikan di dalam maupun di luar lingkar skating. Setiap gerakan berarti saat membawa kebaikan bagi orang lain.</p>
+        </div>
+      </article>
+      <article class="v-card">
+        <img src="assets/img/gbk.jpg" alt="" loading="lazy">
+        <div class="v-shade"></div>
+        <span class="v-num">04</span>
+        <div class="v-body">
+          <h3>KEEP ROLLING</h3>
+          <p>Apa pun yang terjadi, kita terus bergerak. Kami merayakan kemajuan, bukan kesempurnaan. Keep Rolling adalah pengingat untuk tetap konsisten, tetap rendah hati, dan menjaga semangat, di rink, di jalan, dan dalam hidup.</p>
+        </div>
+      </article>
+      <div class="v-end"><span>#TemanBermain<br>TemanBeroda</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISI MISI -->
+<section class="vm" id="visi">
+  <div class="wrap">
+    <div class="vm-grid">
+      <div class="vm-card vision">
+        <p class="eyebrow dark"><span class="dot"></span> Visi</p>
+        <h3 class="vm-big">Platform belajar inline skating yang <em>inklusif, kolaboratif, dan berkelanjutan.</em></h3>
+        <p>Menumbuhkan komunitas yang aktif serta mendorong gaya hidup sehat dan sporty untuk semua orang.</p>
+      </div>
+      <div class="vm-card mission">
+        <p class="eyebrow"><span class="dot"></span> Misi</p>
+        <ol class="vm-list">
+          <li><span>01</span><p>Menyediakan kelas inline skating <b>gratis</b> untuk semua level kemampuan.</p></li>
+          <li><span>02</span><p>Mendorong budaya berbagi ilmu di dalam komunitas.</p></li>
+          <li><span>03</span><p>Menyusun modul belajar yang terstruktur dan ramah pemula.</p></li>
+          <li><span>04</span><p>Membangun sistem belajar peer-to-peer yang berkelanjutan, dari batch ke batch.</p></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AKTIVITAS -->
+<section class="activities" id="aktivitas">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot"></span> Aktivitas Rutin</p>
+    <h2 class="mega">
+      <span class="hl"><span class="hl-in">Roda berputar,</span></span>
+      <span class="hl"><span class="hl-in o">setiap minggu.</span></span>
+    </h2>
+
+    <div class="next-session" id="nextSession">
+      <span class="ns-live"><i></i> Sesi berikutnya</span>
+      <strong id="nsName">Regular Practice</strong>
+      <span class="ns-where" id="nsWhere">Taman Menteng</span>
+      <div class="ns-time" id="nsTime"><b>--</b><small>jam</small><b>--</b><small>mnt</small><b>--</b><small>dtk</small></div>
+    </div>
+
+    <div class="week" id="week">
+      <div data-d="1"><small>SEN</small></div>
+      <div data-d="2" class="on"><small>SEL</small><b>Practice</b></div>
+      <div data-d="3" class="on alt"><small>RAB</small><b>Rolling Out</b></div>
+      <div data-d="4"><small>KAM</small></div>
+      <div data-d="5" class="on"><small>JUM</small><b>Practice</b></div>
+      <div data-d="6" class="bond"><small>SAB</small><b>Bonding*</b></div>
+      <div data-d="0" class="bond"><small>MIN</small><b>Bonding*</b></div>
+    </div>
+    <p class="week-note">*Bonding Time: sebulan sekali di akhir pekan.</p>
+
+    <div class="cards3">
+      <article class="a-card tilt" data-cursor="view">
+        <span class="a-no">01</span>
+        <h3>Regular Practice</h3>
+        <p class="a-when">Selasa &amp; Jumat<br><b>19.00 &ndash; 21.30</b></p>
+        <p class="a-where">Taman Menteng</p>
+        <p class="a-desc">Sesi latihan rutin dengan materi terstruktur, dari keseimbangan dasar hingga teknik lanjutan. Datang sendiri pun pasti ada yang menemani.</p>
+        <div class="a-glow"></div>
+      </article>
+      <article class="a-card tilt alt" data-cursor="view">
+        <span class="a-no">02</span>
+        <h3>Rolling Out</h3>
+        <p class="a-when">Setiap Rabu<br><b>19.30 &ndash; 21.30</b></p>
+        <p class="a-where">Keliling kota Jakarta</p>
+        <p class="a-desc">Jelajahi dan meluncur di berbagai sudut Jakarta bareng Temans. Latihan jadi petualangan.</p>
+        <div class="a-glow"></div>
+      </article>
+      <article class="a-card tilt" data-cursor="view">
+        <span class="a-no">03</span>
+        <h3>Bonding Time</h3>
+        <p class="a-when">Sebulan sekali<br><b>Akhir pekan</b></p>
+        <p class="a-where">Lokasi berganti</p>
+        <p class="a-desc">Waktunya mempererat koneksi dan semangat tim lewat kegiatan seru di luar latihan.</p>
+        <div class="a-glow"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PERJALANAN -->
+<section class="journey" id="perjalanan">
+  <div class="wrap j-grid">
+    <div class="j-left">
+      <p class="eyebrow dark"><span class="dot"></span> Perjalanan</p>
+      <h2 class="mega dark">
+        <span class="hl"><span class="hl-in">Dari 30</span></span>
+        <span class="hl"><span class="hl-in o">jadi ratusan.</span></span>
+      </h2>
+      <p class="j-lead">Dimulai 27 Mei 2025 dengan 30 member Batch 1. Setiap batch, antusiasmenya makin besar.</p>
+
+      <div class="chart" id="chart">
+        <div class="bar-row" data-app="0" data-acc="30"><label>Batch 1</label><div class="bars"><i class="acc"></i></div><span><b>30</b> member</span></div>
+        <div class="bar-row" data-app="160" data-acc="120"><label>Batch 2</label><div class="bars"><i class="app"></i><i class="acc"></i></div><span><b>160</b> daftar &middot; <b>120</b> diterima</span></div>
+        <div class="bar-row" data-app="199" data-acc="80"><label>Batch 3</label><div class="bars"><i class="app"></i><i class="acc"></i></div><span><b>199</b> daftar &middot; <b>80</b> diterima</span></div>
+        <div class="bar-row" data-app="243" data-acc="150"><label>Batch 4</label><div class="bars"><i class="app"></i><i class="acc"></i></div><span><b>243</b> daftar &middot; <b>150</b> diterima</span></div>
+        <div class="legend"><span><i class="app"></i>Pendaftar</span><span><i class="acc"></i>Diterima</span></div>
+      </div>
+    </div>
+
+    <div class="j-right">
+      <div class="tl" id="tl">
+        <div class="tl-line"><span id="tlFill"></span></div>
+        <div class="tl-wheel" id="tlWheel"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#f7931e" stroke="#14146b" stroke-width="10"/><circle cx="50" cy="50" r="10" fill="#14146b"/><path d="M50 12v20M50 68v20M12 50h20M68 50h20" stroke="#14146b" stroke-width="6"/></svg></div>
+
+        <article class="tl-item">
+          <time>27 Mei 2025</time>
+          <h3>TSB resmi berdiri</h3>
+          <p>Dimulai dari 30 member Batch 1, langkah pertama membangun komunitas inline skating yang inklusif dari nol.</p>
+        </article>
+        <article class="tl-item">
+          <time>1 Juli 2025</time>
+          <h3>Batch 2 dibuka</h3>
+          <p>160 pendaftar, 120 member terpilih bergabung dan bertumbuh bersama komunitas.</p>
+        </article>
+        <article class="tl-item">
+          <time>1 Oktober 2025</time>
+          <h3>Batch 3 menyusul</h3>
+          <p>Momentum berlanjut dengan 199 pendaftar dan 80 member baru.</p>
+        </article>
+        <article class="tl-item">
+          <time>18 April 2026</time>
+          <h3>Batch 4, antusiasme tertinggi</h3>
+          <p>243 pendaftar dan 150 member terpilih, cerminan dampak dan daya tarik komunitas yang terus tumbuh.</p>
+        </article>
+        <article class="tl-item">
+          <time>Juni 2026</time>
+          <h3>Perayaan 1 tahun</h3>
+          <p>160 Temans berkumpul di Jambuluwuk Puncak, Bogor untuk akhir pekan penuh permainan, penampilan, dan syukuran.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENT -->
+<section class="events" id="event">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot"></span> Event &amp; Kolaborasi</p>
+    <h2 class="mega">
+      <span class="hl"><span class="hl-in">Bukan cuma</span></span>
+      <span class="hl"><span class="hl-in o">soal skating.</span></span>
+    </h2>
+    <div class="ev-bar">
+      <div class="chips" id="chips" role="tablist">
+        <button class="chip on" data-f="all">Semua</button>
+        <button class="chip" data-f="rolling">Rolling</button>
+        <button class="chip" data-f="sosial">Sosial &amp; Lingkungan</button>
+        <button class="chip" data-f="komunitas">Komunitas</button>
+        <button class="chip" data-f="brand">Kolaborasi Brand</button>
+        <button class="chip" data-f="belajar">Belajar</button>
+      </div>
+      <div class="ev-ctrl">
+        <span class="ev-count" id="evCount">26</span>
+        <button class="ctrl" id="evPrev" aria-label="Sebelumnya"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <button class="ctrl" id="evNext" aria-label="Berikutnya"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="ev-scroll" id="evScroll" data-cursor="drag">
+    <div class="ev-track" id="evTrack"></div>
+  </div>
+  <div class="wrap"><div class="ev-progress"><span id="evBar"></span></div></div>
+</section>
+
+<!-- LOKASI -->
+<section class="spots" id="lokasi">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot"></span> Training &amp; Gathering Spots</p>
+    <h2 class="mega">
+      <span class="hl"><span class="hl-in">Tempat kami</span></span>
+      <span class="hl"><span class="hl-in o">berkumpul.</span></span>
+    </h2>
+  </div>
+  <div class="acc" id="acc">
+    <article class="acc-item on"><img src="assets/img/menteng.jpg" alt="Latihan malam di Taman Menteng" loading="lazy"><div class="acc-shade"></div><span class="acc-no">01</span><h3>Taman Menteng</h3><p>Markas latihan rutin Selasa &amp; Jumat malam.</p></article>
+    <article class="acc-item"><img src="assets/img/gbk.jpg" alt="Berkumpul di GBK Gate 3" loading="lazy"><div class="acc-shade"></div><span class="acc-no">02</span><h3>GBK Gate 3</h3><p>Aspal luas dan teduh di kawasan Senayan.</p></article>
+    <article class="acc-item"><img src="assets/img/senayan.jpg" alt="Senayan Park pada malam hari" loading="lazy"><div class="acc-shade"></div><span class="acc-no">03</span><h3>Senayan Park</h3><p>Ruang terbuka favorit untuk sesi malam.</p></article>
+    <article class="acc-item"><img src="assets/img/kuningan.jpg" alt="ITC Kuningan" loading="lazy"><div class="acc-shade"></div><span class="acc-no">04</span><h3>ITC Kuningan</h3><p>Lantai mal yang mulus untuk latihan teknik.</p></article>
+    <article class="acc-item"><img src="assets/img/cempaka.jpg" alt="ITC Cempaka Mas" loading="lazy"><div class="acc-shade"></div><span class="acc-no">05</span><h3>ITC Cempaka Mas</h3><p>Tempat Costume Parade pertama kami.</p></article>
+    <article class="acc-item"><img src="assets/img/anggrek.jpg" alt="Mall Taman Anggrek" loading="lazy"><div class="acc-shade"></div><span class="acc-no">06</span><h3>Mall Taman Anggrek</h3><p>Sesi indoor yang nyaman, tanpa takut hujan.</p></article>
+  </div>
+</section>
+
+<!-- MEDIA -->
+<section class="media" id="media">
+  <div class="wrap m-grid">
+    <div class="m-left">
+      <p class="eyebrow dark"><span class="dot"></span> Media Coverage</p>
+      <h2 class="mega dark">
+        <span class="hl"><span class="hl-in">Dibicarakan</span></span>
+        <span class="hl"><span class="hl-in o">di mana-mana.</span></span>
+      </h2>
+      <div class="on-air">
+        <h4>Tayang &amp; terdengar di</h4>
+        <ul>
+          <li>TVRI &middot; Jendela Negeri &ldquo;Ngulik Komunitas&rdquo;</li>
+          <li>TV One &middot; &ldquo;Sporty Style&rdquo;</li>
+          <li>RRI Pro 2 Bandung &middot; &ldquo;Sore Ceria Pro 2 Bdg&rdquo;</li>
+          <li>Okezone.com &middot; Interview YouTube</li>
+          <li>Media Radio Berita Online RRI</li>
+          <li>Podcast Roomi Indonesia</li>
+          <li>Podcast Gasmedia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="m-right">
+      <a class="press" href="https://rri.co.id/jakarta/features/1778177/dari-hobi-lahirkan-komunitas-teman-sharing-beroda" target="_blank" rel="noopener"><span>RRI</span><h3>Dari Hobi Lahirkan Komunitas Teman Sharing Beroda</h3><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="press" href="https://m.kumparan.com/kumparanhits/dari-ingin-punya-circle-baru-kini-bikin-komunitas-rollerblade-ratusan-member-27lHCQZOKv5" target="_blank" rel="noopener"><span>Kumparan</span><h3>Dari Ingin Punya Circle Baru, Kini Bikin Komunitas Rollerblade Ratusan Member</h3><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="press" href="https://news.detik.com/berita/d-8630821/komunitas-sepatu-roda-semarakkan-peringatan-hut-ri-di-cfd-rasuna-said" target="_blank" rel="noopener"><span>Detik</span><h3>Komunitas Sepatu Roda Semarakkan Peringatan HUT RI di CFD Rasuna Said</h3><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="press" href="https://baznas.go.id/news-show/BAZNAS_RI_Gandeng_Komunitas_Teman_Sharing_Beroda__Ajak_Masyarakat_Berbagi_di_Bulan_Ramadan/3812" target="_blank" rel="noopener"><span>BAZNAS</span><h3>BAZNAS RI Gandeng Komunitas Teman Sharing Beroda, Ajak Masyarakat Berbagi di Bulan Ramadan</h3><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="press" href="https://urbanvibes.id/2026/05/20/9092-20-mei-2026-lifestyle-teman-sharing-beroda-sambut-member-baru-batch-4-komunitas-sepatu-roda-jakarta-yang-bikin-olahraga-jadi-lebih-seru-dan-positif/" target="_blank" rel="noopener"><span>Urban Vibes</span><h3>Teman Sharing Beroda Sambut Member Baru Batch 4</h3><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="press" href="https://rri.co.id/jakarta/kesehatan/1934831/cegah-cedera-komunitas-teman-sharing-beroda-gandeng-fisioterapis" target="_blank" rel="noopener"><span>RRI</span><h3>Cegah Cedera, Komunitas Teman Sharing Beroda Gandeng Fisioterapis</h3><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="press" href="https://rri.co.id/jakarta/hiburan/1970277/komunitas-tsb-gelar-costume-parade-2025" target="_blank" rel="noopener"><span>RRI</span><h3>Komunitas TSB Gelar Costume Parade 2025</h3><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="press" href="https://rri.co.id/jakarta/hiburan/2865949/teman-sharing-beroda-ruang-berbagi-dan-belajar-sepatu-roda-yang-menyenangkan" target="_blank" rel="noopener"><span>RRI</span><h3>Teman Sharing Beroda: Ruang Berbagi dan Belajar Sepatu Roda yang Menyenangkan</h3><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="press" href="https://lindungihutan.com/blog/rio-fernandes-penggerak-mangrove-kelapapati/" target="_blank" rel="noopener"><span>Lindungi Hutan</span><h3>Rio Fernandes, Penggerak Mangrove Kelapapati</h3><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNER -->
+<section class="partners" id="partner">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot"></span> Partner Highlights</p>
+    <h2 class="mega">
+      <span class="hl"><span class="hl-in">Kreativitas bertemu</span></span>
+      <span class="hl"><span class="hl-in o">komunitas.</span></span>
+    </h2>
+    <p class="p-lead">Tempat kolaborasi berubah menjadi dampak. Terima kasih kepada semua brand, institusi, dan komunitas yang rolling bersama kami.</p>
+  </div>
+  <div class="p-rows" aria-label="Daftar partner">
+    <div class="m-track p-track" data-speed="0.6">
+      <div class="m-set">
+        <span>Deorex</span><b>/</b><span>Garnier</span><b>/</b><span>Decathlon</span><b>/</b><span>Roomi</span><b>/</b><span>Me-O</span><b>/</b><span>BNI</span><b>/</b><span>Ayolinx</span><b>/</b><span>HIA</span><b>/</b><span>ITC Cempaka Mas</span><b>/</b><span>ITC Kuningan</span><b>/</b><span>BAZNAS</span><b>/</b><span>Lindungi Hutan</span><b>/</b><span>DOSS</span><b>/</b><span>Lokalate</span><b>/</b><span>Asar Humanity</span><b>/</b><span>Telkomsel Orbit</span><b>/</b><span>Nipis Madu</span><b>/</b>
+      </div>
+      <div class="m-set">
+        <span>Deorex</span><b>/</b><span>Garnier</span><b>/</b><span>Decathlon</span><b>/</b><span>Roomi</span><b>/</b><span>Me-O</span><b>/</b><span>BNI</span><b>/</b><span>Ayolinx</span><b>/</b><span>HIA</span><b>/</b><span>ITC Cempaka Mas</span><b>/</b><span>ITC Kuningan</span><b>/</b><span>BAZNAS</span><b>/</b><span>Lindungi Hutan</span><b>/</b><span>DOSS</span><b>/</b><span>Lokalate</span><b>/</b><span>Asar Humanity</span><b>/</b><span>Telkomsel Orbit</span><b>/</b><span>Nipis Madu</span><b>/</b>
+      </div>
+    </div>
+    <div class="m-track p-track outline-row" data-speed="-0.8">
+      <div class="m-set">
+        <span>Instax Fujifilm</span><b>/</b><span>Pocari Sweat</span><b>/</b><span>Nutrihub Jakarta</span><b>/</b><span>WRP</span><b>/</b><span>TMII</span><b>/</b><span>Cougar</span><b>/</b><span>SHOWR</span><b>/</b><span>Aquaproof</span><b>/</b><span>L-Men</span><b>/</b><span>Kopikina</span><b>/</b><span>Motion+ Physiotherapy</span><b>/</b><span>Deep8</span><b>/</b><span>Mizone</span><b>/</b><span>Aqua</span><b>/</b>
+      </div>
+      <div class="m-set">
+        <span>Instax Fujifilm</span><b>/</b><span>Pocari Sweat</span><b>/</b><span>Nutrihub Jakarta</span><b>/</b><span>WRP</span><b>/</b><span>TMII</span><b>/</b><span>Cougar</span><b>/</b><span>SHOWR</span><b>/</b><span>Aquaproof</span><b>/</b><span>L-Men</span><b>/</b><span>Kopikina</span><b>/</b><span>Motion+ Physiotherapy</span><b>/</b><span>Deep8</span><b>/</b><span>Mizone</span><b>/</b><span>Aqua</span><b>/</b>
+      </div>
+    </div>
+    <div class="m-track p-track" data-speed="0.7">
+      <div class="m-set">
+        <span>Frisian Flag</span><b>/</b><span>VOLT</span><b>/</b><span>Fanbo</span><b>/</b><span>Mandiri</span><b>/</b><span>Darya-Varia Laboratoria</span><b>/</b><span>Protemil</span><b>/</b><span>Kuningan City</span><b>/</b><span>Jeppworks</span><b>/</b><span>Metarun</span><b>/</b><span>SQUAD</span><b>/</b><span>Acqua Panna</span><b>/</b><span>BKT Runners</span><b>/</b><span>Smile Hunter</span><b>/</b>
+      </div>
+      <div class="m-set">
+        <span>Frisian Flag</span><b>/</b><span>VOLT</span><b>/</b><span>Fanbo</span><b>/</b><span>Mandiri</span><b>/</b><span>Darya-Varia Laboratoria</span><b>/</b><span>Protemil</span><b>/</b><span>Kuningan City</span><b>/</b><span>Jeppworks</span><b>/</b><span>Metarun</span><b>/</b><span>SQUAD</span><b>/</b><span>Acqua Panna</span><b>/</b><span>BKT Runners</span><b>/</b><span>Smile Hunter</span><b>/</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GABUNG -->
+<section class="join" id="gabung">
+  <div class="join-bg" aria-hidden="true"><span>KEEP ROLLING</span></div>
+  <div class="wrap">
+    <p class="eyebrow dark"><span class="dot"></span> Gabung &amp; Kolaborasi</p>
+    <h2 class="mega dark join-title">
+      <span class="hl"><span class="hl-in">Mulai dari nol.</span></span>
+      <span class="hl"><span class="hl-in w">Gratis.</span></span>
+    </h2>
+    <p class="join-lead">Pendaftaran member dibuka per batch lewat Instagram kami. Ikuti akun kami supaya tidak ketinggalan info Batch berikutnya. Brand atau komunitas yang ingin berkolaborasi? Hubungi kami.</p>
+    <div class="join-cta">
+      <a class="btn btn-navy magnetic" href="https://www.instagram.com/temansharingberoda" target="_blank" rel="noopener" data-cursor="link"><span>Ikuti @temansharingberoda</span><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a class="btn btn-line magnetic" href="https://wa.me/6285310746688" target="_blank" rel="noopener" data-cursor="link"><span>Chat +62 853-1074-6688</span></a>
+      <a class="btn btn-line magnetic" href="mailto:info@temansharingberoda.com" data-cursor="link"><span>info@temansharingberoda.com</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap f-grid">
+    <div class="f-brand">
+      <img src="assets/img/logo-white.png" alt="Teman Sharing Beroda">
+      <p>Komunitas inline skating inklusif di Jakarta.<br>Gratis. Ramah pemula. Penuh kebaikan.</p>
+    </div>
+    <div class="f-col">
+      <h5>Jelajahi</h5>
+      <a href="#tentang">Tentang</a><a href="#aktivitas">Aktivitas</a><a href="#event">Event</a><a href="#lokasi">Lokasi</a>
+    </div>
+    <div class="f-col">
+      <h5>Ikuti</h5>
+      <a href="https://www.instagram.com/temansharingberoda" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@temansharingberoda" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.youtube.com/@TemanSharingBeroda" target="_blank" rel="noopener">YouTube</a>
+    </div>
+    <div class="f-col">
+      <h5>Kontak</h5>
+      <a href="mailto:info@temansharingberoda.com">info@temansharingberoda.com</a>
+      <a href="https://wa.me/6285310746688" target="_blank" rel="noopener">+62 853-1074-6688</a>
+    </div>
+  </div>
+  <div class="wrap f-bottom">
+    <span>&copy; 2026 Teman Sharing Beroda</span>
+    <span class="hash">#TemanBermainTemanBeroda</span>
+    <a href="#hero" class="to-top" id="toTop" data-cursor="link">Ke atas <svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" aria-hidden="true">
+  <div class="lb-back" id="lbBack"></div>
+  <div class="lb-card" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <button class="lb-x" id="lbX" aria-label="Tutup"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="lb-img"><img id="lbImg" src="" alt=""></div>
+    <div class="lb-body">
+      <p class="lb-meta"><span id="lbCat"></span><time id="lbDate"></time></p>
+      <h3 id="lbTitle"></h3>
+      <p class="lb-partner" id="lbPartner"></p>
+      <p class="lb-desc" id="lbDesc"></p>
+      <div class="lb-nav"><button id="lbPrev" aria-label="Sebelumnya"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button id="lbNext" aria-label="Berikutnya"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
