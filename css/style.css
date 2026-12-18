@@ -471,3 +471,6 @@ section{position:relative}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .preloader{display:none}
 }
+
+.f-help{max-width:var(--max);margin:1.6rem auto 0;padding:0 var(--pad);text-align:center;font-size:.8rem;color:rgba(255,255,255,.5)}
+.f-help b{color:var(--orange);font-weight:600}
